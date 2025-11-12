@@ -1,0 +1,26 @@
+
+/* make the parent container display children side by side */
+.container {
+    display: flex;
+    align-items: center; /* vertical alignment */
+    justify-content: space-between; /* optional spacing */
+    gap: 20px; /* space between the two divs */
+    padding: 20px;
+}
+
+/* styling for logo */
+#odin-logo {
+    height: 50px;
+    vertical-align: middle;
+}
+
+.logo span {
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+/* optional: control main form width */
+#main-form {
+    max-width: 400px;
+}
